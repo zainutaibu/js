@@ -1,0 +1,59 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chintu Story</title>
+</head>
+<body>
+  <h2>Chintu ki kahani 😄</h2>
+  <div id="story"></div>
+
+  <script>
+    // delay function (2 second ke liye)
+    const wait = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+    async function chintuStory() {
+      const storyDiv = document.getElementById("story");
+
+      storyDiv.innerHTML += "Chintu (bewakoof hai)<br>";
+      await wait(2000);
+
+      storyDiv.innerHTML += "Wo sudhar raha hai...<br>";
+      await wait(2000);
+
+      storyDiv.innerHTML += "Wo ab accha baccha ban chuka hai, par fir bhi Zainab aur Anadiya ko kuch nahi samjhata! 😆<br>";
+    }
+
+    chintuStory();
+  </script>
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chintu Story</title>
+</head>
+<body>
+  <h2>Chintu ki kahani 😄</h2>
+  <div id="story"></div>
+
+  <script>
+    async function chintuStory() {
+      const storyDiv = document.getElementById("story");
+
+      storyDiv.innerHTML += "Chintu (bewakoof hai)<br>";
+      await new Promise(resolve => setTimeout(resolve, 2000));
+
+      storyDiv.innerHTML += "Wo sudhar raha hai...<br>";
+      await new Promise(resolve => setTimeout(resolve, 2000));
+
+      storyDiv.innerHTML += "Wo ab accha baccha ban chuka hai, par fir bhi Zainab aur Anadiya ko kuch nahi samjhata! 😆<br>";
+    }
+
+    chintuStory();
+  </script>
+</body>
+</html>
